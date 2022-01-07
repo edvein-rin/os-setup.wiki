@@ -55,7 +55,7 @@ chezmoi init --apply edvein-rin
 
 #### 2. Run post install script and follow its instructions:
 ```bash
-sh ~/Scripts/post-os-install.sh
+sh ~/scripts/os-setup/post-install.sh
 ```
 
 #### 3. Set Up Firefox:
@@ -78,7 +78,7 @@ sh ~/Scripts/post-os-install.sh
 #### 5. Post Cloud Storage Sync (Mega) Installation Process
 Run (syncs ssh keys with cloud):
 ```bash
-sh ~/Scripts/post-mega-login-in-install.sh
+sh ~/scripts/os-setup/post-mega-login-in-install.sh
 ```
 ??? logining in Github and Gitlab accounts ???
 
