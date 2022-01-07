@@ -1,7 +1,7 @@
 # OS Setup
 
 <ol>
-  <li><a href="/edvein-rin/os-setup/blob/main/README.md"><b>Quick Overview</b></a></li>
+  <li><a href="/edvein-rin/os-setup/wiki/Home"><b>Home</b></a></li>
   <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview"><b>Manjaro</b></a>
     <ol type="1">
       <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview"><b>Overview</b></a>
