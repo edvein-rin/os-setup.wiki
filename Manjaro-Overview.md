@@ -43,7 +43,7 @@
 
 ### Base :computer:
 **Pacman:**
-chezmoi, kitty, zsh, p10k
+lastpass-cli, chezmoi, kitty, zsh, p10k
 make, base-devel, yay, exa, neofetch, tig, github-cli, ncdu,
 ttf-jetbrains-mono,
 vim, nvim, npm, docker, docker-compose,
