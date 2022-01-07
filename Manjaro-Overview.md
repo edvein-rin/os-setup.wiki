@@ -68,4 +68,4 @@ spotify, rust, spotify-adblock
 **AUR:** google-chrome, libpdfium-nojs
 
 ### Home :desktop_computer: 	
-**Pacman:** krita, jupyter-notebook, libreoffice-still
+**Pacman:** krita, pureref, jupyter-notebook, libreoffice-still
