@@ -19,6 +19,7 @@
 **~/**  
 ├── .config  
 ├── .local  
+├── .vpn -> ~/cloud/.vpn  
 ├── .ssh -> ~/cloud/.ssh  
 ├── code  
 ├── cloud  
@@ -42,7 +43,8 @@
 └── xfce4  
 
 **~/cloud/**  
-└── .ssh
+├── .vpn  
+└── .ssh  
 
 
 # Packages
