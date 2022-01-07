@@ -63,9 +63,9 @@ Telegram, Discord, qbitTorrent, VLC, Flameshot
 spotify, rust, spotify-adblock  
 **Snap:** code
 
-### Work Edition :briefcase:
+### Work :briefcase:
 **Pacman:** dbeaver, sqlitebrowser, pgadmin, Opera  
 **AUR:** google-chrome, libpdfium-nojs
 
-### Home Edition :desktop_computer: 	
+### Home :desktop_computer: 	
 **Pacman:** krita, jupyter-notebook, libreoffice-still
