@@ -14,11 +14,12 @@
 | Theme | Gruvbox Material |
 | Dot Files Manager | chezmoi |
 
-# File tree structure
+# Folder Tree Structure
 
-~/  
+**~/**  
 ├── .config  
 ├── .local  
+├── .ssh -> ~/cloud/.ssh  
 ├── code  
 ├── cloud  
 ├── documents  
@@ -28,7 +29,7 @@
 ├── scripts  
 └── work  
 
-~/.config/  
+**~/.config/**  
 ├── autostart  
 ├── chezmoi  
 ├── flameshot  
@@ -37,6 +38,9 @@
 ├── nvim  
 ├── pamac  
 └── xfce4  
+
+**~/cloud/**  
+└── .ssh
 
 
 # Packages
