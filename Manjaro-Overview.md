@@ -40,6 +40,7 @@
 ├── neofetch  
 ├── nvim  
 ├── pamac  
+├── pictures  
 └── xfce4  
 
 **~/cloud/**  
