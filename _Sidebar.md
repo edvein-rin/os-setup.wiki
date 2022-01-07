@@ -7,6 +7,7 @@
       <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview"><b>Overview</b></a>
         <ol type="a">
           <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview#rice">Rice</a></li>
+          <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview#folder-tree-structure">Folder Tree Structure</a></li>
           <li><a href="/edvein-rin/os-setup/wiki/Manjaro-Overview#packages">Packages</a></li>
         </ol>
       </li>
