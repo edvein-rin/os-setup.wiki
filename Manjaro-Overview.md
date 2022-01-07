@@ -14,6 +14,31 @@
 | Theme | Gruvbox Material |
 | Dot Files Manager | chezmoi |
 
+# File tree structure
+
+~/  
+├── .config  
+├── .local  
+├── code  
+├── cloud  
+├── documents  
+│   └── notebooks  
+├── downloads  
+├── pictures  
+├── scripts  
+└── work  
+
+~/.config/  
+├── autostart  
+├── chezmoi  
+├── flameshot  
+├── kitty  
+├── neofetch  
+├── nvim  
+├── pamac  
+└── xfce4  
+
+
 # Packages
 
 ### Base :computer:
