@@ -23,10 +23,12 @@
 ├── code  
 ├── cloud  
 ├── documents  
-│   └── notebooks  
 ├── downloads  
 ├── pictures  
 ├── scripts  
+│   ├── git  
+│   └── os-setup  
+├── univ  
 └── work  
 
 **~/.config/**  
