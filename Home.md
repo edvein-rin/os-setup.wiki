@@ -5,7 +5,7 @@ The whole setup is a dual boot **Manjaro** and **Windows 10**.
 Setup is semi-automatic. There are 2 profiles: **home** and **work**.  
 Both share the whole installation process, but have different additional apps installed and different browser tabs and accounts synced.
 
-Dotfiles stored at [a github repo](https://github.com/edvein-rin/dotfiles) and managed by [chezmoi](https://github.com/twpayne/chezmoi). Private data (ssh, vpn) is stored at cloud ([Mega](mega.nz/)).
+Dotfiles stored at [a github repo](https://github.com/edvein-rin/dotfiles) and managed by [chezmoi](https://github.com/twpayne/chezmoi). Private data (ssh, vpn) is stored at cloud ([Mega](https://mega.nz/)).
 
 ### Overall Installation Guide
 
