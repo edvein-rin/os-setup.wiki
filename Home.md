@@ -9,6 +9,6 @@ Dotfiles stored at [a github repo](https://github.com/edvein-rin/dotfiles) and m
 
 ### Overall Installation Guide
 
-First of all you need to [**install Manjaro**](https://github.com/edvein-rin/os-setup/wiki/Manjaro-Installation) and then [**install Windows**](https://github.com/edvein-rin/os-setup/wiki/Windows#installation) (if needed). Is simplifies installation process as there is no need to fight with **Windows** for boot manager.
+First of all you need to [install **Manjaro**](https://github.com/edvein-rin/os-setup/wiki/Manjaro-Installation) and then [install **Windows**](https://github.com/edvein-rin/os-setup/wiki/Windows#installation) (if needed). Is simplifies installation process as there is no need to fight with **Windows** for boot manager.
 
 For disk of size **238.47GiB** give **88GiB** for **Manjaro** (**58GiB** Root + **30GiB** Home) and **150GiB** for **Windows** (**60GiB** C: + **90GiB** S:).
