@@ -51,20 +51,6 @@
 
 # Packages
 
-### Base :computer:
-**Pacman:**
-chezmoi, lastpass-cli, kitty, zsh, p10k
-make, base-devel, yay, exa, neofetch, tig, github-cli, ncdu,
-ttf-jetbrains-mono,
-vim, nvim, npm, docker, docker-compose,
-Telegram, Discord, qbitTorrent, VLC, Flameshot  
-**AUR:** megasync, rofi-power-menu, skypeforlinux-stable-bin, slack-desktop,
-spotify, rust, spotify-adblock  
-**Snap:** code
-
-### Work :briefcase:
-**Pacman:** dbeaver, sqlitebrowser, pgadmin, Opera  
-**AUR:** google-chrome, libpdfium-nojs
-
-### Home :desktop_computer: 	
-**Pacman:** krita, pureref, jupyter-notebook, libreoffice-still
+[Arch packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_10_install_arch_packages.sh.tmpl#L3)  
+[Aur packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_20_install_aur_packages.sh.tmpl#L3)  
+[Snap packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_30_install_snap_packages.sh.tmpl#L3)
