@@ -34,7 +34,6 @@
 
 **~/.config/**  
 ├── autostart  
-├── chezmoi  
 ├── flameshot  
 ├── kitty  
 ├── neofetch  
