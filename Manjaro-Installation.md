@@ -71,3 +71,8 @@ sh ~/scripts/os-setup/post-mega-login-in-install.sh
 ??? logining in Github and Gitlab accounts ???
 
 # Customization
+
+### 1. Setup wallpaper
+```
+Setting Manager > Desktop > Background
+```
