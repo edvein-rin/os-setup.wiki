@@ -15,38 +15,7 @@
 | Dot Files Manager | chezmoi |
 
 # Folder Tree Structure
-
-**~/**  
-├── .config  
-├── .local  
-├── .ssh -> ~/cloud/.ssh  
-├── .vpn -> ~/cloud/.vpn  
-├── code  
-├── cloud  
-├── documents  
-├── downloads  
-├── pictures  
-├── scripts  
-│   ├── git  
-│   └── os-setup  
-├── univ  
-└── work  
-
-**~/.config/**  
-├── autostart  
-├── flameshot  
-├── kitty  
-├── neofetch  
-├── nvim  
-├── pamac  
-└── xfce4  
-
-**~/cloud/**  
-├── .config  
-│   └── surfing-keys  
-├── .ssh  
-└── .vpn  
-
+Described in details in [dotfiles' README](https://github.com/edvein-rin/dotfiles/blob/main/README.md#folder-tree-structure).
 
 # Packages
 
