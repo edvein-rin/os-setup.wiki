@@ -43,22 +43,10 @@ Don't forget labels and that order of partitions is important. Also leave space 
 
 # Configuration
 
-#### 1. Sync Dotfiles
-Install chezmoi:  
-```bash
-pacman -S chezmoi
-```
-Sync chezmoi account:  
-```bash
-chezmoi init --apply edvein-rin
-```
+#### 1. Dotfiles
+Follow instructions [here](https://github.com/edvein-rin/dotfiles).
 
-#### 2. Run post install script and follow its instructions:
-```bash
-sh ~/scripts/os-setup/post-install.sh
-```
-
-#### 3. Set Up Firefox:
+#### 2. Set Up Firefox:
 1. Login in Firefox Sync.
 2. LastPass sign in.
 3. Sync YomiChan [settings](https://gist.github.com/edvein-rin/08c58d56e7b12e9447db50b250497cb7) and fonts.
@@ -67,7 +55,7 @@ sh ~/scripts/os-setup/post-install.sh
 6. Customize toolbar: icons in order, remove header.
 7. Login in Google accounts.
 
-#### 4. Login In Apps:
+#### 3. Login In Apps:
 1. Telegram
 2. Slack
 3. Spotify
@@ -75,7 +63,7 @@ sh ~/scripts/os-setup/post-install.sh
 5. Discord
 6. Skype
 
-#### 5. Post Cloud Storage Sync (Mega) Installation Process
+#### 4. Post Cloud Storage Sync (Mega) Installation Process
 Run (syncs ssh keys with cloud):
 ```bash
 sh ~/scripts/os-setup/post-mega-login-in-install.sh
