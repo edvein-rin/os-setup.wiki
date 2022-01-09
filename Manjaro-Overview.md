@@ -51,6 +51,4 @@
 
 # Packages
 
-[Arch packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_10_install_arch_packages.sh.tmpl#L3)  
-[Aur packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_20_install_aur_packages.sh.tmpl#L3)  
-[Snap packages](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoiscripts/run_once_30_install_snap_packages.sh.tmpl#L3)
+https://github.com/edvein-rin/dotfiles/blob/19d01d256164f4385077bdb9c6f384890e377438/home/.chezmoi.toml.tmpl#L23-L75
