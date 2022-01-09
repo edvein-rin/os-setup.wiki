@@ -14,19 +14,5 @@
 | Theme | Gruvbox Material |
 | Dot Files Manager | chezmoi |
 
-# Folder Tree Structure
-Described in details in [dotfiles' README](https://github.com/edvein-rin/dotfiles/blob/main/README.md#folder-tree-structure).
-
-# Packages
-
-Stored at [`[data.packages]`](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoi.toml.tmpl#L23) table at `.chezmoi.toml.templ`:
-```go
-[data.packages]
-  arch = """
-    base-devel
-    chezmoi
-    lastpass-cli
-    ...
-  """
-  ...
-```
+# Other
+About [installed packages](https://github.com/edvein-rin/dotfiles/blob/main/README.md#packages), [folder tree structure](https://github.com/edvein-rin/dotfiles/blob/main/README.md#folder-tree-structure) and other you can read in [`dotfiles/README.md`](https://github.com/edvein-rin/dotfiles/blob/main/README.md).
