@@ -51,4 +51,14 @@
 
 # Packages
 
-https://github.com/edvein-rin/dotfiles/blob/19d01d256164f4385077bdb9c6f384890e377438/home/.chezmoi.toml.tmpl#L23-L75
+Stored at [`[data.packages]`](https://github.com/edvein-rin/dotfiles/blob/main/home/.chezmoi.toml.tmpl#L23) table at `.chezmoi.toml.templ`:
+```go
+[data.packages]
+  arch = """
+    base-devel
+    chezmoi
+    lastpass-cli
+    ...
+  """
+  ...
+```
