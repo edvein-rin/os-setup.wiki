@@ -66,7 +66,7 @@ Follow instructions [here](https://github.com/edvein-rin/dotfiles).
 
 # Customization
 
-### 1. Setup wallpaper
+### 1. Setup pictures (wallpapers, neofetch etc)
 ```
-Setting Manager > Desktop > Background
+~/pictures/.config
 ```
