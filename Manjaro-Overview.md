@@ -3,14 +3,14 @@
 |--|--|
 | OS | Manjaro |
 | Desktop Environment | XFCE |
-| Desktop Manager | gdm + gdm-tools-git? |
+| Desktop Manager | gdm |
 | Window Manager | xfce + devilspie? |
 | Compositor | xfce-compositor |
 | Panel | xfce-panel |
 | Navigation | rofi + power-menu |
 | File Manager | Thunar |
 | Terminal | Kitty |
-| Shell | zsh + p10k |
+| Shell | zsh + ohmyzsh + p10k |
 | Theme | Gruvbox Material |
 | Dot Files Manager | chezmoi |
 
