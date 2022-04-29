@@ -21,10 +21,12 @@ Use [Rufus](http://rufus.ie/en/).
 
 - Locale is **ja** :jp: and keyboard is **English (US) Default** :us:
 - Encrypt a disk! :lock:  
-— *Why?*  
-— That's your main protection measure from data being stolen if someone has physical access to your PC.
+That's your main protection measure from data being stolen if someone has physical access to your PC.
 - Make boot, swap, root partitions! :carpentry_saw:   
-Don't forget labels and that order of partitions is important. Also leave space for Windows if needed.  
+Labels and order of partitions are important. Also leave space for Windows if needed.  
+- Don't create separate partitions for home and etc! :satellite:     
+— *Why?*  
+— Because you will get into space troubles :space_invader:  
 
 | Label | File System | Mount Point | Size | Flags |
 | -- | -- | -- | -- | -- |
