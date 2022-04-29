@@ -51,7 +51,7 @@ Follow instructions [here](https://github.com/edvein-rin/dotfiles).
 0. Change download folder to `~/downloads`.
 1. Login in Firefox Sync.
 2. Bitwarden sign in.
-3. Sync YomiChan [settings](https://gist.github.com/edvein-rin/08c58d56e7b12e9447db50b250497cb7) and fonts.
+3. Sync YomiChan [settings](https://gist.github.com/edvein-rin/08c58d56e7b12e9447db50b250497cb7) and [dictionaries](https://foosoft.net/projects/yomichan/#dictionaries).
 4. Sync STG [pages](https://gist.github.com/edvein-rin).
 5. Sync SurfingKeys [config](https://gist.github.com/edvein-rin/101b59b2158bb32ebb1735474ad6c615).
 6. Customize toolbar: icons in order, remove header.
