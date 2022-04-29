@@ -23,7 +23,7 @@ Use [Rufus](http://rufus.ie/en/).
 - Encrypt a disk! :lock:  
 — *Why?*  
 — That's your main protection measure from data being stolen if someone has physical access to your PC.
-- Make boot, swap, root and home partitions! :carpentry_saw:   
+- Make boot, swap, root partitions! :carpentry_saw:   
 Don't forget labels and that order of partitions is important. Also leave space for Windows if needed.  
 
 | Label | File System | Mount Point | Size | Flags |
