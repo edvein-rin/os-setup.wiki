@@ -4,9 +4,9 @@ Windows 10 Pro 64 bit. No spying, useless background processes and other trash. 
 # Installation
 Default Windows install. Nothing is automated yet. Chezmoi, Chocolatey and Boxstarter could solve this.
 
-- Use single partition (only disk C:)!    
+- Use single partition (only disk C:)! :satellite:     
 — *Why?*  
-— Because you will get into space troubles 📡
+— Because you will get into space troubles :space_invader:  
 
 After installing you may need run (at Manjaro) `sudo update-grub` for Windows to appear in grub.
 
