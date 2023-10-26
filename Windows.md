@@ -72,7 +72,7 @@ Radmin VPN
 #### 4. Login in apps:
 1. Telegram
 2. Slack
-3. Spotify
+3. [Spotify](https://github.com/mrpond/BlockTheSpot)
 4. Mega
 5. Discord
 6. Skype
