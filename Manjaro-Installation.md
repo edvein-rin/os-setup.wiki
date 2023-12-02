@@ -1,6 +1,6 @@
 # Preparation
 
-#### 1. Download [Manjaro XFCE ISO](https://manjaro.org/downloads/official/xfce/).
+#### 1. Download [Manjaro XFCE ISO](https://manjaro.org/download/).
 #### 2. Burn the ISO on USB stick:  
 **On Linux:**  
 ```shell
